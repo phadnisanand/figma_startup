@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f5ff">
+    <meta name="description" content="A UX case study template for documenting a thoughtful product design process.">
+    <title>Orbit — UX Case Study</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Hexa home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>hexa<span class="brand-dot">.</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#overview">Overview</a>
+        <a href="#process">Process</a>
+        <a href="#solution">Solution</a>
+      </nav>
+      <a class="header-link" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> UX / UI case study · sample project</p>
+          <h1 id="hero-title">A little more<br>room to <span>grow.</span></h1>
+          <p class="hero-intro">Designing a calmer way for people to build better money habits — one small step at a time.</p>
+          <a class="button button-dark" href="#overview">Explore the case study <span aria-hidden="true">↓</span></a>
+          <div class="hero-meta">
+            <div><span class="meta-label">My role</span><strong>Product designer</strong></div>
+            <div><span class="meta-label">Timeline</span><strong>12 weeks · 2024</strong></div>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="Illustration of the Orbit finance app interface">
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="art-sparkle sparkle-one">✳</div>
+          <div class="art-sparkle sparkle-two">✦</div>
+          <div class="float-label label-top"><span class="label-icon">↗</span> Small steps add up</div>
+          <div class="phone">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="app-top"><span class="app-avatar">O</span><span class="app-menu">•••</span></div>
+              <p class="screen-greeting">Good morning, Alex</p>
+              <p class="screen-caption">Your total balance</p>
+              <p class="screen-balance">$12,480<span>.50</span></p>
+              <div class="balance-change">↗ 8.4% <span>this month</span></div>
+              <div class="chart">
+                <div class="chart-grid"></div>
+                <svg viewBox="0 0 240 86" role="img" aria-label="Balance trending up over time">
+                  <defs>
+                    <linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1">
+                      <stop offset="0" stop-color="#7956ef" stop-opacity=".24"/>
+                      <stop offset="1" stop-color="#7956ef" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                  <path d="M0 68 C22 60 26 62 42 51 S70 55 88 39 S114 48 132 30 S162 39 178 23 S202 29 218 13 S232 14 240 7 V86 H0Z" fill="url(#chartFill)"/>
+                  <path d="M0 68 C22 60 26 62 42 51 S70 55 88 39 S114 48 132 30 S162 39 178 23 S202 29 218 13 S232 14 240 7" fill="none" stroke="#7956ef" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div class="screen-range"><span>1W</span><span>1M</span><span class="selected-range">3M</span><span>1Y</span><span>ALL</span></div>
+              <div class="goal-card">
+                <div class="goal-icon">✦</div>
+                <div><span class="goal-kicker">SAVING GOAL</span><strong>Weekend getaway</strong></div>
+                <span class="goal-arrow">↗</span>
+                <div class="goal-progress"><span></span></div>
+                <small>$760 <span>of $1,200</span></small>
+              </div>
+              <div class="phone-tabs"><span>⌂<small>Home</small></span><span>◷<small>Activity</small></span><span>◎<small>Goals</small></span><span>♙<small>Profile</small></span></div>
+            </div>
+          </div>
+          <div class="float-label label-bottom"><span class="mini-bars"><i></i><i></i><i></i></span> Progress, made visible</div>
+        </div>
+      </section>
+
+      <section class="project-strip" aria-label="Project details">
+        <div><span>THE PROJECT</span><strong>Orbit — personal finance</strong></div>
+        <div><span>PLATFORM</span><strong>iOS app · Responsive web</strong></div>
+        <div><span>TEAM</span><strong>Design · Product · Engineering</strong></div>
+        <div><span>TOOLS</span><strong>Figma · FigJam · Maze</strong></div>
+      </section>
+
+      <section class="section overview-section" id="overview">
+        <div class="section-heading">
+          <p class="eyebrow"><span class="eyebrow-line"></span> 01 / Overview</p>
+          <h2>Money should feel<br><span>less complicated.</span></h2>
+        </div>
+        <div class="overview-copy">
+          <p class="large-copy">Orbit is a personal finance app that helps people feel confident about their money, without making them feel like they need a finance degree.</p>
+          <p>We set out to make everyday money management feel more human. By bringing budgets, spending, and savings goals into one clear space, Orbit turns financial overwhelm into progress people can actually see.</p>
+          <a class="text-link" href="#challenge">The challenge <span aria-hidden="true">↘</span></a>
+        </div>
+      </section>
+
+      <section class="challenge-section" id="challenge">
+        <div class="challenge-intro">
+          <p class="eyebrow"><span class="eyebrow-line"></span> The challenge</p>
+          <h2>Good intentions.<br><span>Messy money.</span></h2>
+          <p>People had the motivation to save, but most tools made it hard to understand where they stood — or what to do next.</p>
+        </div>
+        <div class="challenge-cards">
+          <article class="challenge-card">
+            <span class="card-number">01</span>
+            <div class="challenge-icon icon-lilac">↗</div>
+            <h3>Scattered picture</h3>
+            <p>Balances and bills lived in different apps, making the full picture easy to miss.</p>
+          </article>
+          <article class="challenge-card">
+            <span class="card-number">02</span>
+            <div class="challenge-icon icon-peach">◌</div>
+            <h3>Hard to stay on track</h3>
+            <p>Traditional budgets felt strict and intimidating instead of supportive.</p>
+          </article>
+          <article class="challenge-card">
+            <span class="card-number">03</span>
+            <div class="challenge-icon icon-mint">✦</div>
+            <h3>Progress felt invisible</h3>
+            <p>Without clear feedback, small wins rarely felt like wins at all.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section process-section" id="process">
+        <div class="process-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> 02 / The process</p>
+            <h2>From overwhelm<br>to <span>one clear next step.</span></h2>
+          </div>
+          <p class="process-summary">A focused design process helped us uncover what people needed most, then shape it into an experience that feels clear, useful, and kind.</p>
+        </div>
+        <div class="process-grid">
+          <article class="process-card">
+            <span class="process-count">01</span>
+            <div class="process-visual research-visual">
+              <div class="sticky-note note-a">“I just want<br>to feel on top<br>of things.”</div>
+              <div class="sticky-note note-b">No judgement.<br>Just a plan.</div>
+              <div class="research-blob"></div>
+              <span class="visual-caption">LISTEN & LEARN</span>
+            </div>
+            <h3>Find the friction</h3>
+            <p>We interviewed 8 people and mapped their current money routines to understand where uncertainty crept in.</p>
+            <div class="tag-row"><span>Interviews</span><span>Journey mapping</span></div>
+          </article>
+          <article class="process-card">
+            <span class="process-count">02</span>
+            <div class="process-visual define-visual">
+              <div class="persona-card"><span class="persona-avatar">A</span><div><b>Alex, 29</b><small>Wants to save, needs a simple start</small></div></div>
+              <div class="quote-line line-one"></div><div class="quote-line line-two"></div><div class="quote-line line-three"></div>
+              <div class="insight-pill">Clarity builds confidence <span>✦</span></div>
+              <span class="visual-caption">MAKE SENSE OF IT</span>
+            </div>
+            <h3>Focus on what matters</h3>
+            <p>We grouped recurring pain points into a simple need: help people see where they are and choose a realistic next move.</p>
+            <div class="tag-row"><span>Synthesis</span><span>Prioritization</span></div>
+          </article>
+          <article class="process-card">
+            <span class="process-count">03</span>
+            <div class="process-visual test-visual">
+              <div class="test-phone"><div class="test-dot"></div><div class="test-line"></div><div class="test-line short"></div><div class="test-chart"></div><div class="test-button"></div></div>
+              <div class="test-bubble">Easy to follow <span>✓</span></div>
+              <div class="test-spark">✳</div>
+              <span class="visual-caption">MAKE & TEST</span>
+            </div>
+            <h3>Make it feel effortless</h3>
+            <p>We prototyped a calmer dashboard, tested key tasks, and refined the flow around the feedback we heard.</p>
+            <div class="tag-row"><span>Prototyping</span><span>Usability testing</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="solution-section" id="solution">
+        <div class="solution-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> 03 / The solution</p>
+          <h2>A clearer view.<br><span>A gentler nudge.</span></h2>
+          <p>Orbit brings the essentials together and gives each person a simple, encouraging way forward. No guilt trips. No noisy charts. Just a little more clarity every day.</p>
+          <ul class="solution-list">
+            <li><span>✓</span> One glance to understand your money</li>
+            <li><span>✓</span> Flexible goals that fit real life</li>
+            <li><span>✓</span> Progress you can feel good about</li>
+          </ul>
+          <a class="text-link" href="#results">See the impact <span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="solution-art">
+          <div class="solution-halo"></div>
+          <div class="desktop-card">
+            <div class="desktop-sidebar">
+              <span class="tiny-brand"><i></i> orbit</span>
+              <span class="side-active">⌂ &nbsp; Overview</span>
+              <span>↔ &nbsp; Transactions</span>
+              <span>◎ &nbsp; Goals</span>
+              <span>⚙ &nbsp; Settings</span>
+              <div class="sidebar-profile"><span class="profile-avatar">A</span><span>Alex Morgan<small>Personal account</small></span></div>
+            </div>
+            <div class="desktop-main">
+              <div class="desktop-heading"><span><small>MONDAY, MAY 20</small><b>Your money, in balance.</b></span><span class="desktop-bell">♧</span></div>
+              <div class="desktop-balance"><small>TOTAL BALANCE</small><strong>$12,480.50</strong><span>↗ 8.4% this month</span></div>
+              <div class="desktop-chart"><span>Balance over time <small>Last 6 months⌄</small></span>
+                <svg viewBox="0 0 360 95" role="img" aria-label="Six month balance chart trending upward">
+                  <path d="M0 73 C25 66 36 70 52 59 S86 70 103 49 S137 59 155 43 S180 49 201 37 S226 44 248 24 S280 36 301 19 S327 24 360 7 V95 H0Z" fill="#eee9ff"/>
+                  <path d="M0 73 C25 66 36 70 52 59 S86 70 103 49 S137 59 155 43 S180 49 201 37 S226 44 248 24 S280 36 301 19 S327 24 360 7" fill="none" stroke="#7956ef" stroke-width="3"/>
+                </svg>
+                <div class="chart-months"><span>JAN</span><span>FEB</span><span>MAR</span><span>APR</span><span>MAY</span><span>JUN</span></div>
+              </div>
+              <div class="desktop-bottom">
+                <div class="spending-card"><small>SPENDING THIS MONTH</small><strong>$2,840</strong><div class="spending-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+                <div class="desktop-goal"><div><small>YOUR NEXT GOAL</small><b>Weekend getaway</b></div><div class="goal-ring">63%</div><span>$760 <small>saved so far</small></span></div>
+              </div>
+            </div>
+          </div>
+          <div class="solution-sticker"><span>✦</span><b>Made for real life.</b><small>And all the little wins.</small></div>
+        </div>
+      </section>
+
+      <section class="results-section" id="results">
+        <div class="results-heading">
+          <p class="eyebrow"><span class="eyebrow-line"></span> 04 / The impact</p>
+          <h2>Better money habits,<br><span>one win at a time.</span></h2>
+          <p>Replace these example measures with validated outcomes from your own usability tests or product launch.</p>
+        </div>
+        <div class="results-grid">
+          <div class="result"><strong>XX<span>%</span></strong><p>completed the core task without help</p><small>USABILITY TESTING</small></div>
+          <div class="result"><strong>X.X<span>×</span></strong><p>more likely to check in on their goals</p><small>PROTOTYPE STUDY</small></div>
+          <div class="result"><strong>X<span>/5</span></strong><p>average confidence rating after onboarding</p><small>USER FEEDBACK</small></div>
+        </div>
+      </section>
+
+      <section class="reflection-section">
+        <div class="reflection-mark">“</div>
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> A final thought</p>
+          <blockquote>The best financial tool isn’t the one with the most features. It’s the one that helps you feel a little more capable than you did yesterday.</blockquote>
+          <p class="reflection-credit">WHAT I LEARNED <span>·</span> Start with how people feel, not just what they need to do.</p>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="contact-orb"></div>
+        <p class="eyebrow"><span class="eyebrow-line"></span> Thanks for making it this far</p>
+        <h2>Have a good one<br><span>in mind?</span></h2>
+        <p>I'd love to hear what you're working on.</p>
+        <a class="button button-light" href="mailto:hello@example.com">Let's make it happen <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#" aria-label="Hexa home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>hexa<span class="brand-dot">.</span></span>
+      </a>
+      <p>Designed with intention. Built for the next big idea.</p>
+      <a href="#hero-title">Back to top ↑</a>
+    </footer>
+  </body>
+</html>
